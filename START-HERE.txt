@@ -1,0 +1,8 @@
+Sunday at Home
+
+Extract the ZIP, then open Play.html in a desktop browser. It works offline.
+Use the joystick, tap the floor or use WASD. Tap the character to dress him.
+For the editable game and local server instructions, see source/README.md.
+Play.html is a standalone copy. Editing the source folder won't change it.
+
+The files contain the character's face. Keep them private unless you have permission to share them.

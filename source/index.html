@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<title>Sunday at Home</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<canvas id="game"></canvas>
+<div id="load">Opening the house…</div>
+<div id="hud">
+<header><button id="title" data-go="tasks"><span class="home"><svg width="41" height="41" viewBox="0 0 48 48" stroke="#743e2f" stroke-width="2.6" stroke-linejoin="round"><path fill="#fff0b1" d="M8 21 24 6 40 21V40Q40 43 37 43H11Q8 43 8 40Z"/><path fill="#fd8856" d="M32 13V6h6v13M3 21 21 4Q24 1 27 4L45 21 41 26 24 11 7 26Z"/><path fill="#5caf9f" d="M18 43V32a6 6 0 0 1 12 0V43Z"/><circle fill="#fcb958" cx="24" cy="21" r="3"/></svg></span><span>Sunday at Home<small id="day"></small></span></button>
+<div class="tools"><button id="stars" data-go="tasks" aria-label="Daily stars"></button><button class="round" data-go="help" aria-label="Help" data-i="CircleHelp"></button><button class="round" id="full" data-go="full" aria-label="Full screen" data-i="Maximize"></button></div></header>
+<div id="spots"></div>
+<div id="stick"><div id="nub"></div></div>
+<nav id="dock"></nav>
+<button id="use"></button>
+</div>
+<div id="shade"></div><aside id="panel"></aside>
+<div id="photo"><button class="round" data-go="close" data-i="X" aria-label="Close"></button><div><button data-go="pose">Pose</button><button class="shutter" data-go="snap" aria-label="Take photo"></button><button data-go="zoom">Zoom</button></div></div>
+<div id="toast" role="status"></div>
+<script src="icons.js"></script><script type="module" src="main.js"></script></body></html>
